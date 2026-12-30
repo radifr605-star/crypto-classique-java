@@ -1,0 +1,10 @@
+# Bytecode Java compilé
+*.class
+
+# Fichiers système et éditeurs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.iml
+out/
